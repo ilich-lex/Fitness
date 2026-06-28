@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Персональный фитнес-тренер — пошаговое ведение, корректировка питания и постановка техники. 5+ лет стажа, 100+ успешных клиентов. Запишитесь на тренировку." />
+  <meta name="keywords" content="персональный тренер, фитнес, тренировки, похудение, набор массы, рельеф, здоровье" />
+  <meta property="og:title" content="Персональный тренер — результат без травм" />
+  <meta property="og:description" content="Пошаговое ведение, корректировка питания и постановка техники. Запишитесь на первую тренировку." />
+  <meta property="og:type" content="website" />
+  <title>Персональный тренер — результат без травм</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav" role="banner">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo" aria-label="На главную">
+        <span class="nav__logo-icon" aria-hidden="true">⚡</span>
+        <span>PRO<strong>FIT</strong></span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav__links" role="list">
+          <li><a href="#services" class="nav__link">Форматы</a></li>
+          <li><a href="#pricing" class="nav__link">Цены</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Записаться</a></li>
+        </ul>
+      </nav>
+      <button class="nav__burger" id="nav-burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav__mobile" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Мобильное меню">
+      <ul role="list">
+        <li><a href="#services" class="nav__mobile-link">Форматы</a></li>
+        <li><a href="#pricing" class="nav__mobile-link">Цены</a></li>
+        <li><a href="#contact" class="nav__mobile-link nav__mobile-link--cta">Записаться</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__badge" data-reveal>
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Принимаю клиентов в июле
+        </div>
+        <h1 class="hero__heading" id="hero-heading" data-reveal data-reveal-delay="1">
+          Персональные тренировки,<br />
+          <span class="hero__heading-accent">которые дают результат,</span><br />
+          а не травмы.
+        </h1>
+        <p class="hero__sub" data-reveal data-reveal-delay="2">
+          Пошаговое ведение, корректировка питания и постановка техники.
+        </p>
+        <div class="hero__actions" data-reveal data-reveal-delay="3">
+          <a href="#contact" class="btn btn--primary btn--lg" aria-label="Узнать свободные окна для записи">
+            Узнать свободные окна
+            <svg class="btn__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#services" class="btn btn--ghost btn--lg">
+            Смотреть форматы
+          </a>
+        </div>
+        <ul class="hero__stats" role="list" aria-label="Ключевые показатели" data-reveal data-reveal-delay="3">
+          <li class="hero__stat">
+            <span class="hero__stat-num">5+</span>
+            <span class="hero__stat-label">лет стажа</span>
+          </li>
+          <li class="hero__stat-divider" aria-hidden="true"></li>
+          <li class="hero__stat">
+            <span class="hero__stat-num">100+</span>
+            <span class="hero__stat-label">результатов</span>
+          </li>
+          <li class="hero__stat-divider" aria-hidden="true"></li>
+          <li class="hero__stat">
+            <span class="hero__stat-num">∞</span>
+            <span class="hero__stat-label">мотивации</span>
+          </li>
+        </ul>
+      </div>
+      <a href="#trust" class="hero__scroll" aria-label="Прокрутить вниз">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- ===== TRUST SECTION ===== -->
+    <section class="trust" id="trust" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">Почему выбирают меня</p>
+          <h2 class="section-title" id="trust-heading">Опыт и результат — моё резюме</h2>
+        </div>
+        <ul class="trust__grid" role="list" data-reveal data-reveal-delay="1">
+          <li class="trust__item">
+            <div class="trust__icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" opacity=".15"/><path d="M24 10v14l8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="trust__title">5+ лет стажа</h3>
+            <p class="trust__desc">Работаю с клиентами разного уровня — от новичков до подготовленных спортсменов.</p>
+          </li>
+          <li class="trust__item">
+            <div class="trust__icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" opacity=".15"/><path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="trust__title">Официальная сертификация</h3>
+            <p class="trust__desc">Диплом по физической реабилитации и международные сертификаты фитнес-тренера.</p>
+          </li>
+          <li class="trust__item">
+            <div class="trust__icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" opacity=".15"/><path d="M24 14l2.5 7.5H34l-6.5 4.5 2.5 7.5L24 29l-6 4.5 2.5-7.5L14 21.5h7.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="trust__title">100+ результатов</h3>
+            <p class="trust__desc">Более ста клиентов достигли своих целей: похудели, набрали массу, вернули здоровье.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">Что я предлагаю</p>
+          <h2 class="section-title" id="services-heading">Форматы работы</h2>
+          <p class="section-desc">Выберите формат, который подходит именно вам. Все варианты включают постановку техники и персональный план.</p>
+        </div>
+        <ul class="services__grid" role="list" data-reveal data-reveal-delay="1">
+          <li class="service-card">
+            <div class="service-card__header">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M4 16h4m16 0h4M8 16a8 8 0 1016 0A8 8 0 008 16z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>
+              </div>
+              <span class="service-card__tag">Самый популярный</span>
+            </div>
+            <h3 class="service-card__title">Персональное ведение</h3>
+            <p class="service-card__desc">Полный сопровождение 1-на-1: индивидуальная программа, корректировка питания, еженедельный разбор прогресса.</p>
+            <ul class="service-card__features" role="list">
+              <li>Персональный план тренировок</li>
+              <li>Коррекция питания</li>
+              <li>Поддержка 24/7 в мессенджере</li>
+              <li>Разбор техники упражнений</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary service-card__cta">Выбрать формат</a>
+          </li>
+
+          <li class="service-card">
+            <div class="service-card__header">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><circle cx="11" cy="11" r="4" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="11" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 28a8 8 0 0114 0M14 28a8 8 0 0114 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+            <h3 class="service-card__title">Сплит-тренировка</h3>
+            <p class="service-card__desc">Тренировка на двоих — работаете в одно время, платите меньше. Отлично подходит для друзей или пар.</p>
+            <ul class="service-card__features" role="list">
+              <li>2 человека одновременно</li>
+              <li>Цена ниже персональной</li>
+              <li>Общая программа + адаптация</li>
+              <li>Мотивация партнёра</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline service-card__cta">Выбрать формат</a>
+          </li>
+
+          <li class="service-card">
+            <div class="service-card__header">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="M16 24v4M10 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 14l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <h3 class="service-card__title">Онлайн-программа</h3>
+            <p class="service-card__desc">Получите готовую программу тренировок с видеоинструкциями и планом питания для самостоятельной работы.</p>
+            <ul class="service-card__features" role="list">
+              <li>Готовая программа на месяц</li>
+              <li>Видео-разборы техники</li>
+              <li>План питания в формате PDF</li>
+              <li>Обратная связь раз в неделю</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline service-card__cta">Выбрать формат</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PRICING SECTION ===== -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="section-tag">Прозрачные условия</p>
+          <h2 class="section-title" id="pricing-heading">Прайс-лист</h2>
+          <p class="section-desc">Фиксированные цены без скрытых доплат. При покупке блока — экономия до 20%.</p>
+        </div>
+        <div class="pricing__table" role="table" aria-label="Таблица цен на тренировки" data-reveal data-reveal-delay="1">
+          <div class="pricing__row pricing__row--head" role="row">
+            <span role="columnheader">Формат</span>
+            <span role="columnheader">Включено</span>
+            <span role="columnheader">Цена</span>
+          </div>
+
+          <div class="pricing__row" role="row">
+            <div class="pricing__cell pricing__cell--name" role="cell">
+              <span class="pricing__icon" aria-hidden="true">🎯</span>
+              <div>
+                <strong>Разовая тренировка</strong>
+                <small>Попробуй без риска</small>
+              </div>
+            </div>
+            <div class="pricing__cell" role="cell">
+              <ul class="pricing__features-list" aria-label="Включено в разовую тренировку">
+                <li>60 минут</li>
+                <li>Постановка техники</li>
+                <li>Составление плана</li>
+              </ul>
+            </div>
+            <div class="pricing__cell pricing__cell--price" role="cell">
+              <span class="pricing__price">Уточнить</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+
+          <div class="pricing__row pricing__row--featured" role="row">
+            <div class="pricing__cell pricing__cell--name" role="cell">
+              <span class="pricing__icon" aria-hidden="true">🔥</span>
+              <div>
+                <strong>Блок 8 занятий</strong>
+                <small>Хит продаж · Скидка 10%</small>
+              </div>
+            </div>
+            <div class="pricing__cell" role="cell">
+              <ul class="pricing__features-list" aria-label="Включено в блок 8 занятий">
+                <li>8 × 60 минут</li>
+                <li>Программа на месяц</li>
+                <li>Коррекция питания</li>
+              </ul>
+            </div>
+            <div class="pricing__cell pricing__cell--price" role="cell">
+              <span class="pricing__badge">Популярный</span>
+              <span class="pricing__price">Уточнить</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+
+          <div class="pricing__row" role="row">
+            <div class="pricing__cell pricing__cell--name" role="cell">
+              <span class="pricing__icon" aria-hidden="true">💎</span>
+              <div>
+                <strong>Блок 12 занятий</strong>
+                <small>Максимальный результат · Скидка 20%</small>
+              </div>
+            </div>
+            <div class="pricing__cell" role="cell">
+              <ul class="pricing__features-list" aria-label="Включено в блок 12 занятий">
+                <li>12 × 60 минут</li>
+                <li>Полное сопровождение</li>
+                <li>Онлайн-поддержка 24/7</li>
+                <li>Еженедельный разбор</li>
+              </ul>
+            </div>
+            <div class="pricing__cell pricing__cell--price" role="cell">
+              <span class="pricing__price">Уточнить</span>
+              <a href="#contact" class="btn btn--primary btn--sm">Записаться</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="pricing__note">
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+          Точная стоимость рассчитывается индивидуально после первичной консультации и зависит от ваших целей и графика.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== LEAD FORM SECTION ===== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact__inner">
+          <div class="contact__info">
+            <p class="section-tag">Первый шаг — бесплатно</p>
+            <h2 class="contact__title" id="contact-heading">Оставь заявку для<br /><span class="accent">подбора времени</span></h2>
+            <p class="contact__desc">Заполни форму — свяжусь в течение 15 минут и подберём удобный слот. Первичная консультация бесплатная.</p>
+            <ul class="contact__perks" role="list" aria-label="Преимущества">
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Консультация 15 мин — бесплатно
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Отвечаю в WhatsApp и Telegram
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Работаю 7 дней в неделю
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form" id="lead-form" novalidate aria-label="Форма записи на тренировку">
+            <div class="form-group">
+              <label class="form-label" for="name">Ваше имя <span class="form-required" aria-label="обязательное поле">*</span></label>
+              <input
+                class="form-input"
+                id="name"
+                type="text"
+                name="name"
+                placeholder="Иван Иванов"
+                autocomplete="name"
+                required
+                aria-required="true"
+                minlength="2"
+              />
+              <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">Номер телефона <span class="form-required" aria-label="обязательное поле">*</span></label>
+              <input
+                class="form-input"
+                id="phone"
+                type="tel"
+                name="phone"
+                placeholder="+7 (999) 123-45-67"
+                autocomplete="tel"
+                required
+                aria-required="true"
+              />
+              <span class="form-error" id="phone-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="goal">Ваша цель</label>
+              <div class="form-select-wrap">
+                <select class="form-input form-select" id="goal" name="goal">
+                  <option value="" disabled selected>Выберите цель...</option>
+                  <option value="weight-loss">Похудение</option>
+                  <option value="muscle-gain">Набор массы</option>
+                  <option value="relief">Рельеф</option>
+                  <option value="health">Здоровье и реабилитация</option>
+                </select>
+                <svg class="form-select-arrow" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              </div>
+            </div>
+
+            <button class="btn btn--primary btn--lg btn--full" type="submit" id="form-submit">
+              Отправить заявку
+              <svg class="btn__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <p class="form-privacy">
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/></svg>
+              Ваши данные защищены. Не передаём третьим лицам.
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Success overlay -->
+      <div class="form-success" id="form-success" aria-live="polite" aria-hidden="true" role="status">
+        <div class="form-success__inner">
+          <div class="form-success__icon" aria-hidden="true">✓</div>
+          <h3>Заявка отправлена!</h3>
+          <p>Свяжусь с вами в течение 15 минут.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <a href="#" class="footer__logo" aria-label="На главную">
+        <span aria-hidden="true">⚡</span> PRO<strong>FIT</strong>
+      </a>
+      <p class="footer__copy">© 2024 Персональный тренер. Все права защищены.</p>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__links" role="list">
+          <li><a href="#hero" class="footer__link">Главная</a></li>
+          <li><a href="#services" class="footer__link">Форматы</a></li>
+          <li><a href="#pricing" class="footer__link">Цены</a></li>
+          <li><a href="#contact" class="footer__link">Контакт</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
